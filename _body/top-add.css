@@ -1,0 +1,18 @@
+/* 2026-12-11 v0.1.0 耳鼻咽喉科トップと受診案内の役割分担（トップに足した部品）ここから
+   置き場所：本番ではテーマの assets_ent/css/effect.css の末尾（このページの CSS の置き場）。新しいクラス ent-guide- だけ。px で書く */
+#ent .ent-guide-hint{margin-top:12px}
+#ent .ent-guide-bridge__list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0 0;padding:0;list-style:none}
+#ent .ent-guide-bridge__list>li{display:flex;margin:0;padding:0;list-style:none}
+#ent .ent-guide-bridge__list>li::before,#ent .ent-guide-bridge__list>li::after{content:none;display:none}
+#ent .ent-guide-bridge__item{flex:1;display:flex;align-items:center;gap:12px;padding:14px 16px;background:#FFFFFF;border:1px solid rgba(40,40,40,.2);border-top:3px solid #47691A;border-radius:4px;color:#172025;text-decoration:none;transition:background-color .2s ease,border-color .2s ease}
+#ent .ent-guide-bridge__item:hover{border-color:#47691A;background:#F7FAF2}
+#ent .ent-guide-bridge__item:focus-visible{outline:3px solid #3A5615;outline-offset:2px}
+#ent .ent-guide-bridge__no{flex:none;display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#47691A;color:#FFFFFF;font-size:16px;font-weight:700;line-height:1}
+#ent .ent-guide-bridge__no--kids{font-size:14px}
+#ent .ent-guide-bridge__txt{display:flex;flex-direction:column;gap:2px;min-width:0}
+#ent .ent-guide-bridge__txt b{font-size:16px;line-height:1.5;color:#3A5615}
+#ent .ent-guide-bridge__txt small{font-size:13px;line-height:1.5;color:#4A4F45}
+#ent .ent-guide-faq-more{margin-top:20px}
+@media (max-width:1023px){#ent .ent-guide-bridge__list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:599px){#ent .ent-guide-bridge__list{grid-template-columns:minmax(0,1fr);gap:8px}#ent .ent-guide-bridge__item{padding:12px 14px}}
+/* 2026-12-11 v0.1.0 耳鼻咽喉科トップと受診案内の役割分担 ここまで */

@@ -1,0 +1,468 @@
+<span id="hiyoshi-ent-top-compact" hidden></span>
+<!-- このページのCSSは assets_ent/css/effect.css の末尾へ移設（2026-08-08）。追記・修正はそちらで行う -->
+<script>
+(function () {
+  function startEntGallery() {
+    var root = document.querySelector('#front-top .ent-gv-photo');
+    if (!root || root.getAttribute('data-gallery-ready') === 'true') return;
+    root.setAttribute('data-gallery-ready', 'true');
+    var slides = root.querySelectorAll('.ent-gv-slide');
+    var dots = root.querySelectorAll('.ent-gv-dots span');
+    if (slides.length < 2) return;
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var index = 0;
+    window.setInterval(function () {
+      slides[index].classList.remove('is-on');
+      if (dots[index]) dots[index].classList.remove('is-on');
+      index = (index + 1) % slides.length;
+      slides[index].classList.add('is-on');
+      if (dots[index]) dots[index].classList.add('is-on');
+    }, 7000);
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', startEntGallery);
+  } else {
+    startEntGallery();
+  }
+})();
+</script>
+
+<!-- 耳鼻咽喉科ページ：消化器内科型ファーストビュー／スマホUX最適化 -->
+
+      <section id="front-top">
+        <div class="ent-gv-photo" aria-hidden="true">
+          <div class="ent-gv-slide is-on">
+            <img class="ent-gv-exam-photo" src="https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/11/hiyoshi-ent-examination-hero-768x512.webp" srcset="https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/11/hiyoshi-ent-examination-hero-300x200.webp 300w, https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/11/hiyoshi-ent-examination-hero-768x512.webp 768w, https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/11/hiyoshi-ent-examination-hero-1024x683.webp 1024w, https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/11/hiyoshi-ent-examination-hero.webp 1536w" sizes="(min-width: 1024px) 54vw, 100vw" width="1536" height="1024" decoding="async" fetchpriority="high" alt="診察室で女性医師が患者さんの耳を診る様子（イメージ）">
+          </div>
+          <div class="ent-gv-slide">
+            <img src="https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/08/hiyoshi-ent-feature-pediatric-1280x960-1-768x576.webp" srcset="https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/08/hiyoshi-ent-feature-pediatric-1280x960-1-300x225.webp 300w, https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/08/hiyoshi-ent-feature-pediatric-1280x960-1-768x576.webp 768w, https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/08/hiyoshi-ent-feature-pediatric-1280x960-1-1024x768.webp 1024w, https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/08/hiyoshi-ent-feature-pediatric-1280x960-1.webp 1280w" sizes="auto, 100vw" width="1280" height="960" decoding="async" loading="lazy" alt="小児の耳鼻咽喉科診療">
+          </div>
+          <div class="ent-gv-slide">
+            <img src="https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/08/hiyoshi-ent-feature-cooperation-1280x960-1-768x576.webp" srcset="https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/08/hiyoshi-ent-feature-cooperation-1280x960-1-300x225.webp 300w, https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/08/hiyoshi-ent-feature-cooperation-1280x960-1-768x576.webp 768w, https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/08/hiyoshi-ent-feature-cooperation-1280x960-1-1024x768.webp 1024w, https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/08/hiyoshi-ent-feature-cooperation-1280x960-1.webp 1280w" sizes="auto, 100vw" width="1280" height="960" decoding="async" loading="lazy" alt="院内の内科と耳鼻咽喉科の連携">
+          </div>
+          <div class="ent-gv-dots"><span class="is-on"></span><span></span><span></span></div>
+        </div>
+        <div class="div-section-container">
+          <div class="div-section-body">
+            <div class="div-cta">
+              <div class="div-cta-headline">
+                <div class="div-cta-icon">
+                  <img decoding="async" src="/assets_ent/images/icon-ent.svg" width="137" height="160" loading="lazy" alt="" class="icon">
+                </div>
+                <div class="div-cta-title">
+                  <div class="div-cta-point" aria-label="耳鼻咽喉科の3つの特徴">
+                    <ul class="ul-cta-point">
+                      <li>当日のファイバー検査</li>
+                      <li>小児耳鼻科にも対応</li>
+                      <li>内科と耳鼻科の連携</li>
+                    </ul>
+                  </div>
+                  <h1 class="h-cta-title">日吉駅直結<span class="jyoshi">の</span><br>耳鼻科・耳鼻咽喉科</h1>
+                </div>
+              </div>
+              <div class="div-cta-catchline">
+                <ul class="ul-cta-catchline">
+                  <li><span class="photo"><img decoding="async" src="/assets_ent/images/photo-cta-catchline-1.webp" width="96" height="96" loading="lazy" alt="" class="cover"></span><strong>日吉駅<br>直結0分</strong></li>
+                  <li><span class="multiply">×</span><span class="photo"><img decoding="async" src="/assets_ent/images/photo-cta-catchline-2.webp" width="96" height="96" loading="lazy" alt="" class="cover"></span><strong>細径<br>ファイバー</strong></li>
+                </ul>
+              </div>
+              <!--医師イラストは素材待ちのため非表示。表示するときはこのコメントを外す⇒
+              <div class="div-section-doctor">
+                <img loading="lazy" decoding="async" src="https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/08/hiyoshi-ent-doctor.png" alt="耳鼻咽喉科 担当医師" width="640" height="706">
+                <dl>
+                  <dt>耳鼻咽喉科　専門医<span>（耳・鼻・のど・アレルギー）</span></dt>
+                  <dd>お子さまから大人まで、耳・鼻・のどの不調をご相談ください。</dd>
+                </dl>
+              </div>
+              -->
+              <div class="div-cta-button">
+                <a href="https://lin.ee/6dEl52T" target="_blank" rel="noopener noreferrer" class="a-button-cta-line">
+                  <span class="photo"><img decoding="async" src="/assets_ent/images/photo-cta-button-line.webp" width="112" height="112" loading="lazy" alt="" class="cover"></span>
+                  <div class="div-button-title">
+                    <p class="p-button-title"><strong><img decoding="async" src="/assets_ent/images/icon-line.svg" width="27" height="26" loading="lazy" alt="" class="icon-line"><b>LINE</b>予約</strong></p>
+                    <p class="p-button-text">友だち<br>追加</p>
+                  </div>
+                  <span class="icon"><svg class="icon-arrow" viewBox="0 0 20 20"><use xlink:href="#icon-arrow"></use></svg></span>
+                </a>
+                <a href="https://wakumy.lyd.inc/clinic/hg11049?openExternalBrowser=1" target="_blank" rel="noopener noreferrer" class="a-button-cta-web">
+                  <span class="photo"><img decoding="async" src="/assets_ent/images/photo-cta-button-web.webp" width="112" height="112" loading="lazy" alt="" class="cover"></span>
+                  <div class="div-button-title">
+                    <p class="p-button-title"><strong><b>WEB</b>予約</strong></p>
+                    <p class="p-button-text">24時間<br>いつでも</p>
+                  </div>
+                  <span class="icon"><svg class="icon-arrow" viewBox="0 0 20 20"><use xlink:href="#icon-arrow"></use></svg></span>
+                </a>
+              </div>
+              <p class="gv-tel gv-tel-pill"><a href="tel:0453309428"><svg class="gv-tel-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.2 1.5a1.1 1.1 0 0 0-1 .5L1.3 3.4c-.3.5-.3 1.1-.1 1.6a15.4 15.4 0 0 0 9.8 9.8c.5.2 1.1.2 1.6-.1l1.4-.9c.4-.3.6-.7.5-1.1l-.4-2c-.1-.5-.6-.9-1.1-.8l-2.2.3c-.4.1-.8-.1-1-.5l-1.4-2.6c-.2-.4-.1-.9.2-1.2l1.6-1.5c.4-.3.5-.9.2-1.3L9.1 1.9c-.2-.3-.5-.4-.9-.4H3.2z"></path></svg>お電話は<strong>045-330-9428</strong></a><span class="gv-tel-note">タップして発信</span></p>
+            </div>
+            <!--ファーストビューは医師イラスト方式に変更。元の画像に戻すときはこのコメントを外す⇒
+            <div class="div-mv">
+              <figure class="figure-image">
+                <span class="picture"><img decoding="async" src="/assets_ent/images/photo-front-top-1.webp" loading="lazy" alt="" class="cover" width="1392" height="1044"></span><span class="picture"><img decoding="async" src="/assets_ent/images/photo-front-top-2.webp" loading="lazy" alt="" class="cover" width="1392" height="1044"></span>
+              </figure>
+            </div>
+            -->
+          </div>
+        </div>
+      </section>
+<!-- unified department hours: start -->
+<section id="department-visit-info" class="department-visit-info department-visit-info--ent" aria-labelledby="department-visit-info-title-ent">
+  <div class="department-visit-info__inner">
+    <header class="department-visit-info__header">
+      <h2 id="department-visit-info-title-ent"><span>耳鼻咽喉科の</span><span>診療時間</span></h2>
+      <p class="department-visit-info__lead">平日毎日・土曜午前<br><strong style="color:inherit!important;font-weight:700!important">第2・第4日曜も診療</strong></p>
+    </header>
+    <section class="department-visit-info__panel" aria-labelledby="department-visit-info-title-ent">
+      <div class="department-visit-info__table-wrap">
+            <table class="department-visit-info__table">
+              <caption>耳鼻咽喉科の曜日別診療時間</caption>
+              <thead>
+                <tr><th scope="col">時間</th><th scope="col">月</th><th scope="col">火</th><th scope="col">水</th><th scope="col">木</th><th scope="col">金</th><th scope="col">土</th><th scope="col">日</th><th scope="col">祝</th></tr>
+              </thead>
+              <tbody>
+                
+                <tr>
+                  <th scope="row"><strong>AM</strong><small><span>9:00〜</span><span>13:00</span></small></th>
+                  <td><span aria-label="診療">○</span></td><td><span aria-label="診療">○</span></td><td><span aria-label="診療">○</span></td><td><span aria-label="診療">○</span></td><td><span aria-label="診療">○</span></td><td><span aria-label="診療">○</span></td><td><span class="availability-extended" aria-label="第2・第4日曜のみ診療・9時から13時まで">□</span></td><td><span class="availability-off" aria-label="休診">—</span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><strong>PM</strong><small><span>14:30〜</span><span>18:30</span></small></th>
+                  <td><span aria-label="診療">○</span></td><td><span aria-label="診療">○</span></td><td><span aria-label="診療">○</span></td><td><span aria-label="診療">○</span></td><td><span aria-label="診療">○</span></td><td><span class="availability-off" aria-label="休診">—</span></td><td><span class="availability-extended" aria-label="第2・第4日曜のみ診療・14時から16時まで">□</span></td><td><span class="availability-off" aria-label="休診">—</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+      <ul class="department-visit-info__note-list"><li><strong>○</strong> 診療　<strong>—</strong> 休診</li><li><strong>□</strong> 毎月第2・第4日曜のみ（9:00〜13:00／14:00〜16:00）</li><li>土曜午後、第1・第3・第5日曜と祝日は休診です。</li></ul>
+    </section>
+  </div>
+</section>
+<!-- unified department hours: end -->
+
+<section id="front-problems" class="ent-top-problems">
+        <div class="div-section-container">
+          <div class="div-section-body">
+            <div class="div-section-title">
+              <h2 class="h-front-section-title"><span class="cap"><img decoding="async" src="/assets_ent/images/logo-cocoromi.svg" width="32" height="32" loading="lazy" alt="こころみクリニック" class="logo-cocoromi">Problems</span>こんなときは、<br class="sw">がまんせずご相談ください</h2>
+            </div>
+            <div class="div-section-content">
+              <div class="div-problems">
+                <div class="div-problems-image">
+                  <figure class="figure-image">
+                    <span class="picture"><img decoding="async" src="https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/09/hiyoshi-ent-machiai.webp" width="1600" height="1067" loading="lazy" alt="耳鼻咽喉科の待合スペース" class="cover" srcset="https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/09/hiyoshi-ent-machiai-300x200.webp 300w, https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/09/hiyoshi-ent-machiai-768x512.webp 768w, https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/09/hiyoshi-ent-machiai-1024x683.webp 1024w, https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/09/hiyoshi-ent-machiai.webp 1600w" sizes="auto, 100vw"></span>
+                  </figure>
+                </div>
+                <div class="div-problems-content">
+                  <ul class="ul-problems">
+                    <li>
+                      <p class="p-problems-text"><span class="icon-check-square"><svg class="icon-check" viewBox="0 0 16 16"><use xlink:href="#icon-check"></use></svg></span><a class="a-inline" href="/ent/nasal-obstruction/" data-hiyoshi-when-published>鼻水・鼻づまりが続く</a></p>
+                    </li>
+                    <li>
+                      <p class="p-problems-text"><span class="icon-check-square"><svg class="icon-check" viewBox="0 0 16 16"><use xlink:href="#icon-check"></use></svg></span><a class="a-inline" href="/ent/smell-taste/" data-hiyoshi-when-published>鼻がつまって においが分かりにくい</a></p>
+                    </li>
+                    <li>
+                      <p class="p-problems-text"><span class="icon-check-square"><svg class="icon-check" viewBox="0 0 16 16"><use xlink:href="#icon-check"></use></svg></span><a class="a-inline" href="/ent/allergic-rhinitis/" data-hiyoshi-when-published>くしゃみ・鼻みず（花粉症・アレルギー性鼻炎）</a></p>
+                    </li>
+                    <li>
+                      <p class="p-problems-text"><span class="icon-check-square"><svg class="icon-check" viewBox="0 0 16 16"><use xlink:href="#icon-check"></use></svg></span><a class="a-inline" href="/ent/sublingual-immunotherapy/" data-hiyoshi-when-published>花粉症を根本から相談したい（舌下免疫療法）</a></p>
+                    </li>
+                    <li>
+                      <p class="p-problems-text"><span class="icon-check-square"><svg class="icon-check" viewBox="0 0 16 16"><use xlink:href="#icon-check"></use></svg></span><a class="a-inline" href="/ent/nosebleed/" data-hiyoshi-when-published>鼻血が出る・くり返す</a></p>
+                    </li>
+                    <li>
+                      <p class="p-problems-text"><span class="icon-check-square"><svg class="icon-check" viewBox="0 0 16 16"><use xlink:href="#icon-check"></use></svg></span><a class="a-inline" href="/ent/sinusitis/" data-hiyoshi-when-published>顔が重い・黄色い鼻みず（副鼻腔炎）</a></p>
+                    </li>
+                    <li>
+                      <p class="p-problems-text"><span class="icon-check-square"><svg class="icon-check" viewBox="0 0 16 16"><use xlink:href="#icon-check"></use></svg></span><a class="a-inline" href="/ent/tonsillitis/" data-hiyoshi-when-published>のどの痛み・違和感がある</a></p>
+                    </li>
+                    <li>
+                      <p class="p-problems-text"><span class="icon-check-square"><svg class="icon-check" viewBox="0 0 16 16"><use xlink:href="#icon-check"></use></svg></span><a class="a-inline" href="/ent/hoarseness/" data-hiyoshi-when-published>声がかれた状態が続く</a></p>
+                    </li>
+                    <li>
+                      <p class="p-problems-text"><span class="icon-check-square"><svg class="icon-check" viewBox="0 0 16 16"><use xlink:href="#icon-check"></use></svg></span><a class="a-inline" href="/ent/otitis-externa/" data-hiyoshi-when-published>耳が痛い・かゆい（外耳炎）</a></p>
+                    </li>
+                    <li>
+                      <p class="p-problems-text"><span class="icon-check-square"><svg class="icon-check" viewBox="0 0 16 16"><use xlink:href="#icon-check"></use></svg></span><a class="a-inline" href="/ent/earwax/" data-hiyoshi-when-published>耳あかが気になる・取り方を知りたい</a></p>
+                    </li>
+                    <li>
+                      <p class="p-problems-text"><span class="icon-check-square"><svg class="icon-check" viewBox="0 0 16 16"><use xlink:href="#icon-check"></use></svg></span><a class="a-inline" href="/ent/eustachian-tube/" data-hiyoshi-when-published>耳が詰まった感じがする</a></p>
+                    </li>
+                    <li>
+                      <p class="p-problems-text"><span class="icon-check-square"><svg class="icon-check" viewBox="0 0 16 16"><use xlink:href="#icon-check"></use></svg></span><a class="a-inline" href="/ent/tinnitus/" data-hiyoshi-when-published>耳鳴りがする</a></p>
+                    </li>
+                    <li>
+                      <p class="p-problems-text"><span class="icon-check-square"><svg class="icon-check" viewBox="0 0 16 16"><use xlink:href="#icon-check"></use></svg></span><a class="a-inline" href="/ent/sudden-hearing-loss/" data-hiyoshi-when-published>急に聞こえにくくなった</a></p>
+                    </li>
+                    <li>
+                      <p class="p-problems-text"><span class="icon-check-square"><svg class="icon-check" viewBox="0 0 16 16"><use xlink:href="#icon-check"></use></svg></span><a class="a-inline" href="/ent/dizziness/" data-hiyoshi-when-published>めまいがする</a></p>
+                    </li>
+                    <li>
+                      <p class="p-problems-text"><span class="icon-check-square"><svg class="icon-check" viewBox="0 0 16 16"><use xlink:href="#icon-check"></use></svg></span><a class="a-inline" href="/ent/otitis-media-child/" data-hiyoshi-when-published>子どもが耳を痛がる（中耳炎）</a></p>
+                    </li>
+                    <li>
+                      <p class="p-problems-text"><span class="icon-check-square"><svg class="icon-check" viewBox="0 0 16 16"><use xlink:href="#icon-check"></use></svg></span><a class="a-inline" href="/ent/snoring/" data-hiyoshi-when-published>いびき・日中の強い眠気がある</a></p>
+                    </li>
+                  </ul>
+                  <p class="p-text">鼻づまり・のどの違和感・声がれが気になる方は、<a class="a-inline" href="/ent/fiber-exam-nose-throat/">ファイバー検査の流れと、受診当日に分かること</a>もご確認ください。検査が必要かどうかは診察で判断します。</p>
+                  <p class="p-text ent-guide-hint">受診先に迷う症状（急ぐ症状・発熱・飲み込みのつかえなど）は、<a class="a-inline" href="/ent/reservation-info/#hrg-check">受診案内の「受診先を確かめる」</a>でご確認いただけます。</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="front-reason" class="ent-top-reasons">
+        <div class="div-section-container">
+          <div class="ent-top-reasons__background"><img decoding="async" src="/assets_ent/images/photo-front-reason-bg-1.webp" width="2160" height="1620" loading="lazy" alt="" class="cover"></div>
+          <div class="div-section-body">
+            <div class="div-section-title">
+              <h2 class="h-front-section-title white"><span class="cap"><img decoding="async" src="/assets_ent/images/logo-cocoromi.svg" width="32" height="32" loading="lazy" alt="こころみクリニック" class="logo-cocoromi">Reason</span>耳鼻咽喉科が<br class="sw">選ばれる3つの理由</h2>
+            </div>
+            <div class="div-section-content">
+              <ul class="ent-top-reasons__list">
+                <li>
+                  <div class="ent-top-reasons__card">
+                    <div class="ent-top-reasons__number">01</div>
+                    <div class="ent-top-reasons__content">
+                      <div class="ent-top-reasons__copy">
+                        <h3 class="ent-top-reasons__title">受診当日のファイバー検査</h3>
+                        <p class="p-text">耳・鼻・のどの症状に応じて、細径ファイバースコープの検査を受診当日に行えます。モニター画像を一緒に見ながらご説明します。</p>
+                        <p class="p-text ent-top-reasons__more"><a class="a-inline" href="/ent/fiber-exam-nose-throat/#flow">検査の流れを見る</a></p>
+                      </div>
+                      <div class="ent-top-reasons__photo">
+                        <figure class="figure-image">
+                          <span class="picture"><img decoding="async" src="https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/08/hiyoshi-ent-shinsatsu2.jpg" width="1600" height="1067" loading="lazy" alt="耳鼻咽喉科の診察室と検査設備" class="cover"></span>
+                        </figure>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+                <li>
+                  <div class="ent-top-reasons__card">
+                    <div class="ent-top-reasons__number">02</div>
+                    <div class="ent-top-reasons__content">
+                      <div class="ent-top-reasons__copy">
+                        <h3 class="ent-top-reasons__title">小児耳鼻科にも対応</h3>
+                        <p class="p-text">お子さまの鼻水・鼻づまり・中耳炎・耳垢などを診療します。年齢や様子に合わせて、できるだけ不安を減らせるようにご説明します。</p>
+                      </div>
+                      <div class="ent-top-reasons__photo">
+                        <figure class="figure-image">
+                          <span class="picture"><img decoding="async" src="https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/08/hiyoshi-ent-choryoku.jpg" width="1600" height="1067" loading="lazy" alt="聴力検査室" class="cover"></span>
+                        </figure>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+                <li>
+                  <div class="ent-top-reasons__card">
+                    <div class="ent-top-reasons__number">03</div>
+                    <div class="ent-top-reasons__content">
+                      <div class="ent-top-reasons__copy">
+                        <h3 class="ent-top-reasons__title">内科と耳鼻科の連携</h3>
+                        <p class="p-text">発熱やせきなど受診先に迷う症状もご相談いただけます。年齢や症状に応じて、院内の内科または適切な医療機関をご案内します。</p>
+                      </div>
+                      <div class="ent-top-reasons__photo">
+                        <figure class="figure-image">
+                          <span class="picture"><img decoding="async" src="https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/08/hiyoshi-ent-uketsuke.jpg" width="1600" height="1067" loading="lazy" alt="日吉駅前こころみクリニックの受付" class="cover"></span>
+                        </figure>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="front-examination">
+        <div class="div-section-container">
+          <div class="div-section-bg"><span class="photo"><img decoding="async" src="https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/08/hiyoshi-ent-shinsatsu.jpg" width="1600" height="1067" loading="lazy" alt="耳鼻咽喉科の診察の様子" ></span></div>
+          <div class="div-section-body">
+            <div class="div-section-title">
+              <h2 class="h-front-section-title white"><span class="cap"><img decoding="async" src="/assets_ent/images/logo-cocoromi.svg" width="32" height="32" loading="lazy" alt="こころみクリニック" class="logo-cocoromi">Examination</span>診療内容</h2>
+            </div>
+            <div class="div-section-content">
+              <ul class="ul-examination">
+                <li>
+                  <div class="div-examination">
+                    <h3 class="h-examination-title"><span>診療<span>01</span></span><span>花粉症・アレルギー性鼻炎</span></h3>
+                    <p class="p-text">飲み薬や点鼻薬、舌下免疫療法など、症状や適応を確認したうえで治療をご提案します。</p>
+                  </div>
+                </li>
+                <li>
+                  <div class="div-examination">
+                    <h3 class="h-examination-title"><span>診療<span>02</span></span><span>難聴・耳鳴り・めまい</span></h3>
+                    <p class="p-text">めまいには耳の病気だけでなく、脳や目などが関係する場合があります。診察結果に応じて、検査や他科受診をご案内します。</p>
+                  </div>
+                </li>
+                <li>
+                  <div class="div-examination">
+                    <h3 class="h-examination-title"><span>診療<span>03</span></span><span>小児耳鼻咽喉科</span></h3>
+                    <p class="p-text">お子さまに多い中耳炎やアデノイド肥大をはじめ、外耳炎・耳垢栓塞・耳下腺炎などにも対応します。</p>
+                  </div>
+                </li>
+                <li>
+                  <div class="div-examination">
+                    <h3 class="h-examination-title"><span>診療<span>04</span></span><span>のどの違和感・異物感</span></h3>
+                    <p class="p-text">のどの違和感・声がれ・痛みを診療します。必要に応じて細径ファイバーで確認し、症状に合わせて検査や他院での評価をご案内します。</p>
+                  </div>
+                </li>
+              </ul>
+              
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--医師紹介は担当医の情報が確定するまで非表示。復活させるときはこのコメントを外す⇒
+            -->
+      <section class="section-content ent-guide-bridge" aria-labelledby="ent-guide-bridge-title"><div class="div-section-container"><div class="div-section-content-body"><section class="section-content-subsection"><h2 id="ent-guide-bridge-title" class="h3-content-title">はじめての方・お子さまと受診される方へ</h2><p class="p-text">受診先の確かめ方、予約のしかた、当日の準備は「耳鼻咽喉科の受診案内」にまとめています。</p><ul class="ent-guide-bridge__list"><li><a class="ent-guide-bridge__item" href="/ent/reservation-info/#hrg-check"><span class="ent-guide-bridge__no">1</span><span class="ent-guide-bridge__txt"><b>受診先を確かめる</b><small>急ぐ症状・発熱・飲み込みのつかえ</small></span></a></li><li><a class="ent-guide-bridge__item" href="/ent/reservation-info/#hrg-reserve"><span class="ent-guide-bridge__no">2</span><span class="ent-guide-bridge__txt"><b>予約する</b><small>WEB・LINE・電話／予約なしのとき</small></span></a></li><li><a class="ent-guide-bridge__item" href="/ent/reservation-info/#hrg-visit"><span class="ent-guide-bridge__no">3</span><span class="ent-guide-bridge__txt"><b>当日の準備</b><small>事前問診・持ち物・受付から会計まで</small></span></a></li><li><a class="ent-guide-bridge__item" href="/ent/reservation-info/#hrg-kids"><span class="ent-guide-bridge__no ent-guide-bridge__no--kids">子</span><span class="ent-guide-bridge__txt"><b>お子さまと受診する</b><small>年齢・親子での受診・ベビーカー</small></span></a></li></ul></section></div></div></section>
+
+<nav id="front-flow" class="patient-specialty-return" aria-label="耳鼻咽喉科の受診案内">
+  <a class="department-visit-shortcut" href="/ent/reservation-info/">予約・受診の流れを見る</a>
+</nav>
+
+      <section id="front-faq" aria-labelledby="ent-faq-title">
+        <div class="div-section-container">
+          <div class="div-section-body">
+            <div class="div-section-title">
+              <h2 id="ent-faq-title" class="h-front-section-title"><span class="cap"><img decoding="async" src="/assets_ent/images/logo-cocoromi.svg" width="32" height="32" loading="lazy" alt="こころみクリニック" class="logo-cocoromi">FAQ</span>よくあるご質問</h2>
+            </div>
+            <div class="div-section-content">
+              <ul class="ul-faq">
+                <li>
+                  <details class="details-faq">
+                    <summary class="summary-faq"><b>Q</b><em>急に聞こえにくくなったり、強いめまいが出た場合はどうすればよいですか？</em><span class="icon"><svg class="icon-accordion" viewBox="0 0 16 16"><use xlink:href="#icon-accordion"></use></svg></span></summary>
+                    <p class="p-faq-text"><b>A</b>突然聞こえにくくなった場合は、早めに耳鼻咽喉科へご相談ください。当院の耳鼻咽喉科が休診の日や当日の受診が難しい場合は、予約を待ち続けず、聴力検査を受けられるほかの耳鼻咽喉科をできるだけ早く受診してください。強いめまいに激しい頭痛・ろれつが回らない・手足のまひを伴う場合は、脳の病気の可能性があるため、ためらわず119番へご連絡ください。</p>
+                  </details>
+                </li>
+                <li>
+                  <details class="details-faq">
+                    <summary class="summary-faq"><b>Q</b><em>内視鏡（ファイバースコープ）は痛いですか？</em><span class="icon"><svg class="icon-accordion" viewBox="0 0 16 16"><use xlink:href="#icon-accordion"></use></svg></span></summary>
+                    <p class="p-faq-text"><b>A</b>できるだけ負担が少なくなるよう配慮して行います。鼻やのどに違和感が出たり、くしゃみ、咳き込み、吐き気を感じたりすることがあります。鼻の粘膜から少量の出血（鼻血）が出ることもあります。感じ方には個人差があります。不安やつらさがある場合は、診察時にお伝えください。</p>
+                  </details>
+                </li>
+                <li>
+                  <details class="details-faq">
+                    <summary class="summary-faq"><b>Q</b><em>花粉症だけでも受診してよいですか？</em><span class="icon"><svg class="icon-accordion" viewBox="0 0 16 16"><use xlink:href="#icon-accordion"></use></svg></span></summary>
+                    <p class="p-faq-text"><b>A</b>もちろんです。症状を確認し、飲み薬や点鼻薬などの治療をご提案します。舌下免疫療法は、対象となるアレルゲンや年齢などの適応を確認してご案内します。</p>
+                  </details>
+                </li>
+                <li>
+                  <details class="details-faq">
+                    <summary class="summary-faq"><b>Q</b><em>鼻水吸引や耳垢だけでも大丈夫ですか？</em><span class="icon"><svg class="icon-accordion" viewBox="0 0 16 16"><use xlink:href="#icon-accordion"></use></svg></span></summary>
+                    <p class="p-faq-text"><b>A</b>はい、ご相談いただけます。鼻水吸引や耳垢除去のみでも、症状に応じて診察・処置を行います。</p>
+                  </details>
+                </li>
+                <li>
+                  <details class="details-faq">
+                    <summary class="summary-faq"><b>Q</b><em>子どもは何歳から診てもらえますか？</em><span class="icon"><svg class="icon-accordion" viewBox="0 0 16 16"><use xlink:href="#icon-accordion"></use></svg></span></summary>
+                    <p class="p-faq-text"><b>A</b>年齢の制限はありません。乳児のお子さまもご相談いただけます。親子での受診やベビーカーについては、<a class="a-inline" href="/ent/reservation-info/#hrg-kids">受診案内</a>でご案内しています。</p>
+                  </details>
+                </li>
+              </ul>
+              <p class="p-text ent-guide-faq-more">予約のしかた・待ち時間・持ち物などは、<a class="a-inline" href="/ent/reservation-info/#hrg-reserve">耳鼻咽喉科の受診案内</a>でご案内しています。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      
+<section id="front-doctor" aria-labelledby="ent-doctor-title"><div class="div-section-container"><div class="div-section-body"><div class="div-section-title"><h2 id="ent-doctor-title" class="h-front-section-title white"><span class="cap"><img decoding="async" src="/assets_ent/images/logo-cocoromi.svg" width="32" height="32" loading="lazy" alt="" class="logo-cocoromi">Doctor</span>医師紹介</h2></div><div class="div-section-content"><div class="div-content-1"><div class="div-message"><h3 class="h-catchline">気になる症状を、<br>分かりやすく丁寧に診療します</h3><div class="div-text"><p class="p-text">耳・鼻・のどの症状は、日常生活の過ごしやすさにも関わります。患者さんのお話を丁寧に伺い、検査や治療について分かりやすくお伝えすることを大切にします。小さな違和感でも、気になることがありましたらご相談ください。</p><p class="p-text">常勤・女性医師　津田鮎子</p></div></div><div class="div-profile"><h3 class="h-title">略歴</h3><p class="p-text">広島大学病院 耳鼻咽喉科<br>広島赤十字・原爆病院 耳鼻咽喉科<br>JA尾道総合病院 耳鼻咽喉科<br>JA広島総合病院 耳鼻咽喉科</p></div></div><div class="div-content-2"><div class="div-image"><figure class="figure-image"><span class="picture"><img decoding="async" src="https://hiyoshi-cocoromi-cl.jp/wp-content/uploads/2026/08/ent-consultation-face-hidden-v2.webp" width="1280" height="853" loading="lazy" alt="女性医師による耳鼻咽喉科の診療イメージ" class="cover"></span><figcaption class="ent-doctor-caption">診療イメージ（津田医師ご本人の写真ではありません）</figcaption></figure></div><div class="div-profile"><h3 class="h-title">専門</h3><p class="p-text">耳・鼻・のどの症状、小児耳鼻咽喉科、花粉症・アレルギー性鼻炎</p></div></div></div></div></div></section>
+<section id="front-clinic">
+        <div class="div-section-container">
+          <div class="div-section-body">
+            <div class="div-section-title">
+              <h2 class="h-front-section-title white"><span class="cap"><img decoding="async" src="/assets_ent/images/logo-cocoromi.svg" width="32" height="32" loading="lazy" alt="こころみクリニック" class="logo-cocoromi">Clinic</span><span class="title">診療時間・アクセス</span></h2>
+              <!--心療内科は計画休止中のため非表示。再開するときは、この下の行を生かして、そのまた下の行を消す⇒
+<h3 class="h-clinic-title">日吉駅前こころみクリニック<b><strong>内科</strong><strong>耳鼻咽喉科</strong><strong>心療内科</strong></b></h3>
+              -->
+              <h3 class="h-clinic-title">日吉駅前こころみクリニック<b><strong>内科</strong><strong>耳鼻咽喉科</strong><strong>美容皮膚科</strong></b></h3>
+            </div>
+            <div class="div-section-content">
+              <div class="div-clinic">
+                <div class="div-content-1">
+                  <ul class="ul-content">
+                    <li>
+                      <dl class="dl-clinic">
+                        <dt>診療時間</dt>
+                        <dd>
+                          <p class="p-text">月〜金曜 9:00〜13:00 / 14:30〜18:30<br>土曜 9:00〜13:00<br>第2・第4日曜 9:00〜13:00 / 14:00〜16:00</p>
+                        </dd>
+                        <dd>
+                          <dl class="dl-timetable">
+                            <dt>診療時間</dt>
+                            <dd>
+                              <dl class="dl-table-tr">
+                                <dt class="dt-number">9:00~13:00</dt>
+                                <dd>
+                                  <dl class="dl-table-td"><dt>月</dt><dd>●</dd></dl>
+                                  <dl class="dl-table-td"><dt>火</dt><dd>●</dd></dl>
+                                  <dl class="dl-table-td"><dt>水</dt><dd>●</dd></dl>
+                                  <dl class="dl-table-td"><dt>木</dt><dd>●</dd></dl>
+                                  <dl class="dl-table-td"><dt>金</dt><dd>●</dd></dl>
+                                  <dl class="dl-table-td"><dt>土</dt><dd>●</dd></dl>
+                                  <dl class="dl-table-td"><dt>日</dt><dd aria-label="毎月第2・第4日曜のみ診療">□</dd></dl>
+                                  <dl class="dl-table-td"><dt>祝</dt><dd>-</dd></dl>
+                                </dd>
+                              </dl>
+                              <dl class="dl-table-tr">
+                                <dt class="dt-number">14:30~18:30</dt>
+                                <dd>
+                                  <dl class="dl-table-td"><dt>月</dt><dd>●</dd></dl>
+                                  <dl class="dl-table-td"><dt>火</dt><dd>●</dd></dl>
+                                  <dl class="dl-table-td"><dt>水</dt><dd>●</dd></dl>
+                                  <dl class="dl-table-td"><dt>木</dt><dd>●</dd></dl>
+                                  <dl class="dl-table-td"><dt>金</dt><dd>●</dd></dl>
+                                  <dl class="dl-table-td"><dt>土</dt><dd>-</dd></dl>
+                                  <dl class="dl-table-td"><dt>日</dt><dd aria-label="毎月第2・第4日曜のみ診療">□</dd></dl>
+                                  <dl class="dl-table-td"><dt>祝</dt><dd>-</dd></dl>
+                                </dd>
+                              </dl>
+                            </dd>
+                          </dl>
+                          <p class="p-notes">□ 毎月第2・第4日曜のみ診療（午後は14:00〜16:00）。土曜午後、第1・第3・第5日曜と祝日は休診です。</p>
+                          <p class="p-notes">最新の休診・代診情報は<a href="https://hiyoshi-cocoromi-cl.jp/news/" class="a-inline">お知らせ・休診情報</a>をご確認ください。</p>
+                        </dd>
+                      </dl>
+                    </li>
+                    <li>
+                      <dl class="dl-clinic">
+                        <dt>アクセス</dt>
+                        <dd>
+                          <p class="p-text">〒223-0061 神奈川県横浜市港北区日吉2-1-4<br>東急東横線・目黒線、横浜市営地下鉄グリーンライン<br class="lw">日吉駅西口直結（東急百貨店隣接）</p>
+                        </dd>
+                      </dl>
+                    </li>
+                  </ul>
+                </div>
+                <div class="div-content-2">
+                  <div class="div-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6492.00287322744!2d139.64003634957743!3d35.5536667133478!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60185f9a1a706cf1%3A0xfc90943f08a2f0c0!2z5pel5ZCJ6aeF5YmN44GT44GT44KN44G_5raI5YyW5Zmo5YaF6KaW6Y-h44Kv44Oq44OL44OD44Kv!5e0!3m2!1sja!2sjp!4v1779175850410!5m2!1sja!2sjp" width="624" height="390" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="fixed-map-frame"></iframe>
+                  </div>
+                  <div class="div-link">
+                    <a href="https://maps.app.goo.gl/gn3tb5wKqoHdDRLw9" target="_blank" rel="noopener noreferrer" class="a-button white-border"><span class="text">Google Mapを見る</span><span class="icon"><svg class="icon-arrow" viewBox="0 0 20 20"><use xlink:href="#icon-arrow"></use></svg></span></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+<section class="dept-seo-intro department-local-intro department-local-intro--lower" aria-labelledby="ent-local-title">
+  <div class="div-section-container">
+    <div class="div-section-body">
+      <h2 id="ent-local-title">
+  <span class="local-prefix">日吉・綱島・港北区の</span>
+  <span class="local-main">
+    <span class="local-main-line">はな・のど・みみ</span>
+    <span class="local-main-line">花粉症・アレルギー</span>
+  </span>
+</h2>
+      <p>日吉・綱島・港北区で耳鼻咽喉科をお探しの方へ。日吉駅直結の日吉駅前こころみクリニックでは、はな・のど・みみの症状や花粉症・アレルギーのご相談に対応し、細径ファイバーで負担の少ない検査を行います。</p>
+    </div>
+  </div>
+</section>
+
+<section class="section-content" aria-labelledby="published-guide-853"><div class="div-section-container"><div class="div-section-content-body"><nav class="hiyoshi-resource-links hiyoshi-resource-links--internal" aria-label="受診前に確認したい記事"><h2 id="published-guide-853" class="hiyoshi-resource-links__title">受診前に確認したい記事</h2><ul class="hiyoshi-resource-links__list"><li class="hiyoshi-resource-links__item"><a class="hiyoshi-resource-links__link" href="/ent/fiber-exam-nose-throat/"><span>のど・鼻のファイバー検査の流れ</span><span class="hiyoshi-resource-links__arrow" aria-hidden="true">›</span></a></li><li class="hiyoshi-resource-links__item"><a class="hiyoshi-resource-links__link" href="/ent/reservation-info/"><span>耳鼻咽喉科の受診案内（受診先・予約・当日の準備）</span><span class="hiyoshi-resource-links__arrow" aria-hidden="true">›</span></a></li><li class="hiyoshi-resource-links__item"><a class="hiyoshi-resource-links__link" href="/general/respiratory/cough-throat-department/"><span>咳・のどの症状は何科へ？相談先の目安</span><span class="hiyoshi-resource-links__arrow" aria-hidden="true">›</span></a></li></ul></nav></div></div></section>
